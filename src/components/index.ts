@@ -1,0 +1,11 @@
+export { default as Board } from './Board';
+export { default as Tile } from './Tile';
+export { default as Grid } from './Grid';
+export { default as ScoreBoard } from './ScoreBoard';
+export { default as Controls } from './Controls';
+export { default as Configurator } from './Configurator';
+export { default as GameOverModal } from './GameOverModal';
+export { default as Instructions } from './Instructions';
+export { default as Modal } from './Modal';
+export { default as HelpButton } from './HelpButton';
+export { default as HelpContent } from './HelpContent';
